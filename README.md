@@ -1,5 +1,13 @@
 # 30DayMapChallenge 2026 — NG Cartography
 
+## Day 12 · Power
+
+**The pull of the hills — Vladivostok.** A copper engraving of the modelled
+component of gravity along slopes, for a one-kilogram mass. The authorised white
+version 04 is copied unchanged. PNG and editable SVG are available; working data remain local.
+The SVG contains live text and requires Garamond and IBM Plex fonts.
+
+
 ## Day 11 · Senses: Sound
 
 **Vladivostok, in five bird voices.** Five real four-second recording excerpts

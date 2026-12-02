@@ -194,3 +194,17 @@ Coastline: copyright OpenStreetMap contributors, snapshot 25 October 2026,
 Open Database License 1.0. https://www.openstreetmap.org/copyright
 The data archive is an aggregate with separate per-file source terms.
 The SVG contains vector linework and outlined lettering; no font software.
+
+
+## Day 12 · Power
+
+The pull of the hills — Vladivostok: design by NG Cartography, Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+
+Coast: © OpenStreetMap contributors, snapshot 25 October 2026, Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+Data layers retain separate source terms. SVG contains live text; no font software is embedded.
