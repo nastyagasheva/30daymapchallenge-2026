@@ -208,3 +208,16 @@ https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contrib
 Coast: © OpenStreetMap contributors, snapshot 25 October 2026, Open Database License 1.0.
 https://www.openstreetmap.org/copyright
 Data layers retain separate source terms. SVG contains live text; no font software is embedded.
+
+
+## Day 13 · Interactions
+
+Container connections — Primorye: design by NG Cartography, Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Railways and administrative geography: © OpenStreetMap contributors, snapshot 25 October 2026; Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+Natural Earth land mask: public domain.
+Terrain context: Mapzen Terrain Tiles; Shuttle Radar Topography Mission and Global Multi-resolution Terrain Elevation Data 2010 courtesy of the United States Geological Survey; ETOPO1 courtesy of the National Oceanic and Atmospheric Administration.
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Carrier and operator sources are linked in the gallery; no original source texts are redistributed. SVG lettering is outlined; the terrain image is embedded. Working data remain local.
