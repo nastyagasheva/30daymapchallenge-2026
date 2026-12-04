@@ -221,3 +221,17 @@ Natural Earth land mask: public domain.
 Terrain context: Mapzen Terrain Tiles; Shuttle Radar Topography Mission and Global Multi-resolution Terrain Elevation Data 2010 courtesy of the United States Geological Survey; ETOPO1 courtesy of the National Oceanic and Atmospheric Administration.
 https://github.com/tilezen/joerd/blob/master/docs/attribution.md
 Carrier and operator sources are linked in the gallery; no original source texts are redistributed. SVG lettering is outlined; the terrain image is embedded. Working data remain local.
+
+
+## Day 15 · Inside out
+
+Relief, reversed. — southern Primorye / Sea of Japan. Design by NG Cartography, Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Surface: Mapzen Terrain Tiles; Shuttle Radar Topography Mission and Global Multi-resolution Terrain Elevation Data 2010 courtesy of the United States Geological Survey; ETOPO1 courtesy of the National Oceanic and Atmospheric Administration.
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+Settlement names and coordinates: Center for Advanced Governance, release 12 March 2021; Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+https://data.rcsi.science/data-catalog/datasets/160/
+
+Marine label placement sources are linked in the gallery. Original source texts, font files, reference artwork and working data are not redistributed. The accepted SVG has outlined lettering and embedded raster surface images.
